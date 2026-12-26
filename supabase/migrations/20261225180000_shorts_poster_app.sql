@@ -1,7 +1,7 @@
 -- Shorts Poster. Everything here lives in the private `poster` schema.
 -- It never touches public tables, auth, or the other storage buckets.
 
-create extension if not exists pg_net;
+create extension if not exists pg_net with schema extensions;
 
 -- 1. Sets -------------------------------------------------------------------
 create table poster.sets (
